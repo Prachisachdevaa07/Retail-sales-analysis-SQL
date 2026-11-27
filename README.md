@@ -20,19 +20,7 @@ The goal is to transform raw sales data into meaningful information that can sup
 - Identify top-performing products and regions.
 - Find the highest-revenue customers.
 - Answer business questions using SQL queries.
-
----
-
-## 🛠️ Tools & Technologies
-
-| Tool | Purpose |
-|---|---|
-| PostgreSQL | Database management and data analysis |
-| pgAdmin 4 | SQL query execution and database management |
-| Microsoft Excel | Source dataset |
-| SQL | Data cleaning, transformation, and analysis |
-| GitHub | Project documentation and version control |
-
+  
 ---
 
 ## 📂 Dataset Description
